@@ -1,0 +1,82 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    padding:40px;
+}
+
+form{
+
+    width:700px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+fieldset{
+
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    padding:20px;
+}
+
+legend{
+
+    font-weight:bold;
+}
+
+.row{
+
+    display:flex;
+    align-items:flex-start;
+    margin-bottom:15px;
+}
+
+label{
+
+    width:150px;
+}
+
+input[type=text],
+input[type=number],
+input[type=email],
+select,
+textarea{
+
+    flex:1;
+    padding:8px;
+    border:1px solid #999;
+    border-radius:5px;
+}
+
+textarea{
+
+    resize:vertical;
+}
+
+.option-group{
+
+    display:flex;
+    gap:20px;
+}
+
+button{
+
+    float:right;
+    padding:10px 25px;
+    background:#003cff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+
+    background:#0026aa;
+}
